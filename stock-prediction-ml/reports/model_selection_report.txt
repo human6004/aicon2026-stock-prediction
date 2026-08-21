@@ -1,0 +1,29 @@
+MODEL SELECTION REPORT:
+
+1. Chon model chi tren VALIDATION; TEST khong tham gia xep hang.
+2. Tieu chi phu: Recall_UP cao hon neu F1_UP bang nhau.
+3. Tieu chi don gian: Logistic Regression < Random Forest < Gradient Boosting.
+
+4. Xep hang VALIDATION theo F1_UP, Recall_UP, roi do don gian:
+   1. Model: Random Forest, F1_UP: 0.453425, Recall_UP: 0.563133, Accuracy: 0.570499, CV_F1_UP: 0.475522
+   2. Model: Gradient Boosting, F1_UP: 0.442717, Recall_UP: 0.516145, Accuracy: 0.588916, CV_F1_UP: 0.476513
+   3. Model: Logistic Regression, F1_UP: 0.434259, Recall_UP: 0.518024, Accuracy: 0.572999, CV_F1_UP: 0.457093
+
+   Baselines tren VALIDATION:
+   - Always UP: F1_UP=0.480658, Recall_UP=1.000000
+   - Always NOT_UP: F1_UP=0.000000, Recall_UP=0.000000
+
+5. Model duoc chon tren VALIDATION:
+   Model: Random Forest
+   F1_UP: 0.453425
+   Recall_UP: 0.563133
+   Validation baseline passed: False
+   Validation baseline warning: Selected candidate VALIDATION F1_UP=0.453425 is below baseline Always UP=0.480658.
+
+6. Danh gia FINAL TEST mot lan:
+   F1_UP: 0.431458
+   Recall_UP: 0.630282
+   TEST always-UP passed: True
+   TEST baseline warning:
+
+7. File model cuoi cung: models/final_model.pkl

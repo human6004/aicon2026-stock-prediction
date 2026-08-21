@@ -1,0 +1,32 @@
+# Repo gốc chỉ giữ rule chung. Rule riêng của project nằm ở
+# stock-prediction-ml/.gitignore (git đọc nested .gitignore theo từng thư mục).
+
+# Secrets - không bao giờ commit, ở bất kỳ cấp nào
+.env
+*.env
+!.env.example
+
+# Python environment và cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File khóa tạm của Microsoft Office
+~$*
+
+# Bản sao thủ công do Explorer sinh ra
+* - Copy.*
+
+# Backup git một lần
+*_backup_git_*/
